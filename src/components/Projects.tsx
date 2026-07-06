@@ -1,0 +1,196 @@
+import React from 'react';
+import { Github, ExternalLink, TrendingUp, Zap } from 'lucide-react';
+
+interface ProjectMetric {
+  label: string;
+  value: string;
+  icon: React.ReactNode;
+}
+
+interface Project {
+  title: string;
+  description: string;
+  image: string;
+  technologies: string[];
+  metrics: ProjectMetric[];
+  highlights: string[];
+  githubUrl: string;
+  demoUrl: string;
+}
+
+export const Projects: React.FC = () => {
+  const projects: Project[] = [
+    {
+      title: 'Generative AI in Precision Medicine for Breast Cancer',
+      description: 'An intelligent clinical decision support system designed to assist oncologists in diagnostics and drug sensitivity profiling.',
+      image: '/project-cancer.png',
+      technologies: ['Python', 'Gemini AI', 'LLMs', 'RAG', 'Embeddings', 'Machine Learning'],
+      metrics: [
+        { label: 'Prediction Accuracy', value: '+67%', icon: <TrendingUp className="h-4 w-4 text-emerald-400" /> },
+        { label: 'Subtype Analysis Time', value: '3× Faster', icon: <Zap className="h-4 w-4 text-amber-400" /> }
+      ],
+      highlights: [
+        'AI-based breast cancer diagnosis & prognosis pipelines.',
+        'Deep cancer subtype classification using genomic data.',
+        'Drug sensitivity prediction modeling based on patient profiles.',
+        'Intelligent clinical decision support dashboard.',
+        'Production-ready end-to-end AI validation workflow.'
+      ],
+      githubUrl: 'https://github.com/Ameeza',
+      demoUrl: '#'
+    },
+    {
+      title: 'Traffic Flow Optimization System',
+      description: 'A smart computer vision solution targeting gridlock reductions and adaptive signal control in dense urban environments.',
+      image: '/project-traffic.png',
+      technologies: ['Python', 'OpenCV', 'Computer Vision', 'Streamlit', 'YOLO'],
+      metrics: [
+        { label: 'Traffic Flow Increase', value: '+40%', icon: <TrendingUp className="h-4 w-4 text-emerald-400" /> },
+        { label: 'Queue Time Reduction', value: '-33%', icon: <Zap className="h-4 w-4 text-amber-400" /> }
+      ],
+      highlights: [
+        'Real-time object detection & vehicle counting.',
+        'Adaptive, demand-responsive traffic signal scheduling.',
+        'Interactive live congestion status dashboard.',
+        'Heatmap density visualization for city planners.'
+      ],
+      githubUrl: 'https://github.com/Ameeza',
+      demoUrl: '#'
+    },
+    {
+      title: 'MAX – Student Personal Assistant',
+      description: 'A voice-enabled personal academic AI assistant designed to optimize study scheduling, email management, and classroom productivity.',
+      image: '/project-max.png',
+      technologies: ['Python', 'Streamlit', 'Gemini 1.5 Flash', 'SpeechRecognition', 'Pyttsx3'],
+      metrics: [
+        { label: 'Productivity Boost', value: '+60%', icon: <TrendingUp className="h-4 w-4 text-emerald-400" /> },
+        { label: 'Interaction Latency', value: '< 1s', icon: <Zap className="h-4 w-4 text-amber-400" /> }
+      ],
+      highlights: [
+        'Voice-to-text input with intelligent speech synthesis responses.',
+        'Automated academic email draft generation.',
+        'Multi-turn conversation history with context preservation.',
+        'Strict educational safety guardrails (safe academic mode).'
+      ],
+      githubUrl: 'https://github.com/Ameeza',
+      demoUrl: '#'
+    }
+  ];
+
+  return (
+    <section id="projects" className="relative py-24 border-t border-white/5">
+      {/* Decorative Blur Backgrounds */}
+      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] rounded-full bg-primary-purple/5 blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full bg-accent-cyan/5 blur-[150px] pointer-events-none -z-10" />
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <h2 className="text-base font-semibold text-accent-cyan tracking-wider uppercase font-display">
+            Featured Projects
+          </h2>
+          <h3 className="text-3xl sm:text-4xl font-display font-extrabold text-white">
+            Pioneering AI Implementations
+          </h3>
+          <div className="w-20 h-1 bg-gradient-to-r from-primary-purple to-primary-blue mx-auto rounded-full" />
+        </div>
+
+        {/* Projects Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          {projects.map((project, index) => (
+            <div
+              key={index}
+              className="glass-panel rounded-[24px] overflow-hidden border border-white/10 hover:border-accent-cyan/45 hover:shadow-2xl hover:shadow-cyan-500/5 group transition-all duration-300 flex flex-col h-full shadow-lg shadow-black/30"
+            >
+              {/* Project Image Container */}
+              <div className="relative aspect-[16/10] overflow-hidden border-b border-white/5 bg-slate-950">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80" />
+              </div>
+
+              {/* Card Body */}
+              <div className="p-6 sm:p-8 flex flex-col justify-between flex-grow text-left space-y-6">
+                <div className="space-y-4">
+                  {/* Title & Description */}
+                  <h4 className="text-xl font-display font-extrabold text-white group-hover:text-accent-cyan transition-colors leading-snug">
+                    {project.title}
+                  </h4>
+                  <p className="text-slate-400 text-sm leading-relaxed">
+                    {project.description}
+                  </p>
+
+                  {/* Highlights Bullet List */}
+                  <ul className="space-y-2 pt-2">
+                    {project.highlights.map((highlight, hIdx) => (
+                      <li key={hIdx} className="flex items-start text-xs text-slate-400 leading-normal">
+                        <span className="h-1.5 w-1.5 rounded-full bg-accent-cyan mt-1.5 mr-2 shrink-0" />
+                        <span>{highlight}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="space-y-5 pt-4 border-t border-white/5">
+                  {/* Impact Metrics */}
+                  <div className="grid grid-cols-2 gap-4">
+                    {project.metrics.map((metric, mIdx) => (
+                      <div key={mIdx} className="p-3 rounded-xl bg-white/5 border border-white/5 flex items-center space-x-2.5">
+                        <div className="p-2 rounded-lg bg-slate-900 border border-white/5 shrink-0">
+                          {metric.icon}
+                        </div>
+                        <div className="text-left">
+                          <div className="text-xs text-slate-500 font-medium leading-none">
+                            {metric.label}
+                          </div>
+                          <div className="text-sm font-bold text-white mt-1 leading-none font-mono">
+                            {metric.value}
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Technology Badges */}
+                  <div className="flex flex-wrap gap-1.5">
+                    {project.technologies.map((tech, tIdx) => (
+                      <span
+                        key={tIdx}
+                        className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-slate-900/60 border border-slate-800 text-slate-300 hover:text-white transition-colors"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+
+                  {/* Project Links */}
+                  <div className="flex items-center space-x-3 pt-2">
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 flex items-center justify-center space-x-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-300 hover:text-white bg-slate-900 border border-slate-850 hover:border-slate-700 transition-all duration-300"
+                    >
+                      <Github className="h-4 w-4" />
+                      <span>Codebase</span>
+                    </a>
+                    <a
+                      href={project.demoUrl}
+                      className="flex-1 flex items-center justify-center space-x-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-primary-purple to-primary-blue hover:from-primary-purple/90 hover:to-primary-blue/90 border border-white/10 shadow-lg shadow-purple-500/10 hover:shadow-purple-500/25 transition-all duration-300"
+                    >
+                      <ExternalLink className="h-4 w-4 text-accent-cyan" />
+                      <span>Live Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};

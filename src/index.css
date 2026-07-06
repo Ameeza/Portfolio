@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-dark-bg: #0b1120;
+  --color-dark-card: rgba(21, 30, 51, 0.6);
+  --color-primary-purple: #7c3aed;
+  --color-primary-blue: #2563eb;
+  --color-accent-cyan: #22d3ee;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 3s infinite alternate;
+  --animate-typing: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+  }
+  @keyframes pulse-glow {
+    0% { box-shadow: 0 0 15px rgba(124, 58, 237, 0.2), 0 0 5px rgba(37, 99, 235, 0.1); }
+    100% { box-shadow: 0 0 25px rgba(124, 58, 237, 0.4), 0 0 15px rgba(34, 211, 238, 0.3); }
+  }
+}
+
+/* Custom Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b1120;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Glassmorphism Utility */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-glow {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), 0 0 15px rgba(124, 58, 237, 0.1);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+/* Gradient text utility */
+.text-gradient {
+  background: linear-gradient(135deg, #a78bfa 0%, #60a5fa 50%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-purple-blue {
+  background: linear-gradient(135deg, #7c3aed 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Tech icon floaters */
+.tech-icon-float-1 { animation: float 5s ease-in-out infinite; }
+.tech-icon-float-2 { animation: float 6s ease-in-out infinite 1s; }
+.tech-icon-float-3 { animation: float 7s ease-in-out infinite 2s; }
+.tech-icon-float-4 { animation: float 5.5s ease-in-out infinite 1.5s; }
+.tech-icon-float-5 { animation: float 6.5s ease-in-out infinite 0.5s; }
+.tech-icon-float-6 { animation: float 8s ease-in-out infinite 3s; }
+.tech-icon-float-7 { animation: float 4.5s ease-in-out infinite 2.5s; }
+.tech-icon-float-8 { animation: float 7.5s ease-in-out infinite 0.8s; }
+
+/* Timeline connector line */
+.timeline-line {
+  background: linear-gradient(to bottom, #7c3aed, #2563eb, #22d3ee);
+}
