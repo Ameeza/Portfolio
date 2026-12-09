@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Multi-agent retrieval augmented generation workflow">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252d20"/><stop offset="1" stop-color="#101510"/></linearGradient>
+ <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7ff8a"/><stop offset="1" stop-color="#8ebc45"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="560" fill="url(#bg)"/>
+<g opacity=".12" stroke="#c7f36b"><path d="M0 70H900M0 140H900M0 210H900M0 280H900M0 350H900M0 420H900M0 490H900"/><path d="M90 0V560M180 0V560M270 0V560M360 0V560M450 0V560M540 0V560M630 0V560M720 0V560M810 0V560"/></g>
+<text x="48" y="54" fill="#c7f36b" font-family="monospace" font-size="14" letter-spacing="4">AGENTIC RAG / SYSTEM OVERVIEW</text>
+<text x="48" y="104" fill="#f1f4e9" font-family="Arial,sans-serif" font-size="35" font-weight="700">Research, retrieved. Answers grounded.</text>
+<g fill="#1c241a" stroke="#7c9d4c" stroke-width="1.5">
+ <rect x="48" y="205" width="155" height="110" rx="8"/>
+ <rect x="274" y="205" width="155" height="110" rx="8"/>
+ <rect x="500" y="150" width="155" height="92" rx="8"/>
+ <rect x="500" y="260" width="155" height="92" rx="8"/>
+ <rect x="500" y="370" width="155" height="92" rx="8"/>
+ <rect x="727" y="245" width="125" height="110" rx="8" stroke="#c7f36b"/>
+</g>
+<g fill="#c7f36b" font-family="monospace" font-size="12" letter-spacing="1">
+ <text x="70" y="240">01 / INPUT</text><text x="295" y="240">02 / PLANNER</text>
+ <text x="520" y="180">03A / VECTOR</text><text x="520" y="290">03B / KEYWORD</text><text x="520" y="400">03C / RERANK</text>
+ <text x="747" y="280">04 / ANSWER</text>
+</g>
+<g fill="#e7eadf" font-family="Arial,sans-serif" font-size="17" font-weight="600">
+ <text x="70" y="275">User query</text><text x="296" y="275">LangGraph</text>
+ <text x="520" y="210">ChromaDB</text><text x="520" y="320">BM25 search</text><text x="520" y="430">Cohere</text>
+ <text x="746" y="314">LLM output</text>
+</g>
+<g stroke="#c7f36b" stroke-width="2" fill="none" filter="url(#glow)">
+ <path d="M203 260H274M429 260H465V196H500M465 260H500M465 260V416H500M655 196H690V300H727M655 306H727M655 416H690V300"/>
+</g>
+<g fill="#c7f36b"><circle cx="465" cy="260" r="5"/><circle cx="690" cy="300" r="5"/></g>
+<text x="48" y="518" fill="#88967a" font-family="monospace" font-size="12" letter-spacing="2">PYTHON · LANGGRAPH · LANGCHAIN · HYBRID RETRIEVAL</text>
+</svg>

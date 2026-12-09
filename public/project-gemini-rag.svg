@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Gemini multi-agent RAG assistant</title>
+  <desc id="desc">Abstract illustration of connected AI agents, document retrieval, and a vector database.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172d"/><stop offset="1" stop-color="#241447"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="600" cy="350" r="250" fill="#6d28d9" opacity=".12"/>
+  <g stroke="#64748b" stroke-width="5" opacity=".75" fill="none">
+    <path d="M600 350 L300 190 M600 350 L900 190 M600 350 L300 530 M600 350 L900 530"/>
+    <path d="M300 190 L170 350 M900 190 L1030 350 M300 530 L170 390 M900 530 L1030 390" stroke-dasharray="12 14"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="420" y="230" width="360" height="240" rx="34" fill="#172554" stroke="url(#accent)" stroke-width="8"/>
+    <circle cx="600" cy="315" r="48" fill="url(#accent)"/>
+    <path d="M580 315h40M600 295v40" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+    <text x="600" y="405" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700">MULTI-AGENT RAG</text>
+    <text x="600" y="442" text-anchor="middle" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="22">GEMINI + LANGGRAPH</text>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g><rect x="125" y="120" width="260" height="135" rx="24" fill="#1e293b" stroke="#8b5cf6" stroke-width="4"/><text x="255" y="178" fill="#fff" font-size="27" font-weight="700">Research Planner</text><text x="255" y="216" fill="#cbd5e1" font-size="20">Agent</text></g>
+    <g><rect x="815" y="120" width="260" height="135" rx="24" fill="#1e293b" stroke="#22d3ee" stroke-width="4"/><text x="945" y="178" fill="#fff" font-size="27" font-weight="700">Gemini LLM</text><text x="945" y="216" fill="#cbd5e1" font-size="20">Reasoning</text></g>
+    <g><rect x="125" y="495" width="260" height="135" rx="24" fill="#1e293b" stroke="#22d3ee" stroke-width="4"/><text x="255" y="553" fill="#fff" font-size="27" font-weight="700">ChromaDB</text><text x="255" y="591" fill="#cbd5e1" font-size="20">Vector Retrieval</text></g>
+    <g><rect x="815" y="495" width="260" height="135" rx="24" fill="#1e293b" stroke="#8b5cf6" stroke-width="4"/><text x="945" y="553" fill="#fff" font-size="27" font-weight="700">Cohere</text><text x="945" y="591" fill="#cbd5e1" font-size="20">Reranking</text></g>
+  </g>
+</svg>
